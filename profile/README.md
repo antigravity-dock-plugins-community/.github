@@ -3,6 +3,8 @@
 # 🚀 AGY Dock 插件生态社区
 **Google Antigravity 外部标准插件的官方生态聚集地**
 
+**简体中文** · [English](https://github.com/antigravity-dock-plugins-community/.github/blob/main/profile/README.en.md)
+
 [![主程序 AGY Dock](https://img.shields.io/badge/主程序-haoan33%2FAGY--Dock-6366f1?style=for-the-badge)](https://github.com/haoan33/AGY-Dock)
 [![社区发帖讨论区](https://img.shields.io/badge/社区论坛-Discussions-10b981?style=for-the-badge)](https://github.com/antigravity-dock-plugins-community/community/discussions)
 [![一键插件模板](https://img.shields.io/badge/开发模板-agy--plugin--template-f59e0b?style=for-the-badge)](https://github.com/antigravity-dock-plugins-community/agy-plugin-template)
